@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/(.*)", "destination": "https://jnhc-mra.or.jp/join/", "permanent": false }
+  ]
+}
